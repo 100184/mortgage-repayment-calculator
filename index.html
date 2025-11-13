@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css" />
+  <title>Frontend Mentor | Mortgage repayment calculator</title>
+</head>
+<body>
+  <main class="calculator">
+    <!-- ========== FORM SECTION ========== -->
+    <section class="form-section">
+      <header>
+        <h1>Mortgage Calculator</h1>
+        <button id="clear" class="clear-btn">Clear All</button>
+      </header>
+
+      <form id="mortgage-form">
+        <div class="input-group">
+          <label for="amount">Mortgage Amount</label>
+          <input type="number" id="amount" placeholder="e.g. 300000" required>
+        </div>
+
+        <div class="flex-inputs">
+          <div class="input-group">
+            <label for="term">Mortgage Term (years)</label>
+            <input type="number" id="term" placeholder="e.g. 25" required>
+          </div>
+
+          <div class="input-group">
+            <label for="rate">Interest Rate (%)</label>
+            <input type="number" id="rate" step="0.01" placeholder="e.g. 5.25" required>
+          </div>
+        </div>
+
+        <fieldset class="input-group">
+          <legend>Mortgage Type</legend>
+          <label>
+            <input type="radio" name="type" value="repayment" checked>
+            Repayment
+          </label>
+          <label>
+            <input type="radio" name="type" value="interest-only">
+            Interest Only
+          </label>
+        </fieldset>
+
+        <button type="submit" class="calc-btn">
+          <img src="./assets/images/icon-calculator.svg" alt="" aria-hidden="true">
+          Calculate Repayments
+        </button>
+      </form>
+    </section>
+
+    <!-- ========== RESULTS SECTION ========== -->
+    <section class="results-section" id="results">
+      <div class="empty">
+        <img src="./assets/images/illustration-empty.svg" alt="Empty results illustration" class="empty-img">
+        <h2>Results shown here</h2>
+        <p>
+          Complete the form and click <strong>“Calculate repayments”</strong> to see what
+          your monthly repayments would be.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
